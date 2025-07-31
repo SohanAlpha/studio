@@ -11,6 +11,7 @@ const navLinks = [
   { href: '#education', label: 'Education' },
   { href: '#skills', label: 'Skills' },
   { href: '#projects', label: 'Projects' },
+  { href: '#contact', label: 'Contact' },
 ];
 
 export default function Header() {
@@ -46,7 +47,7 @@ export default function Header() {
                     </Button>
                 </SheetTrigger>
                 <SheetContent side="left" className="w-[300px] sm:w-[400px]">
-                    <SheetTitle className="sr-only">Mobile Navigation Menu</SheetTitle>
+                    <SheetTitle>Navigation Menu</SheetTitle>
                     <nav className="flex flex-col gap-4 mt-8">
                         {navLinks.map((link) => (
                            <SheetClose asChild key={link.href}>
