@@ -30,7 +30,7 @@ export default function HeroSection() {
             </div>
             <div className="flex justify-center">
                 <Image
-                    src="https://placehold.co/400x400.png"
+                    src="/sohan.png"
                     width={400}
                     height={400}
                     alt="Sohan Paul"
